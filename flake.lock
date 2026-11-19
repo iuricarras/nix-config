@@ -74,11 +74,11 @@
         ]
       },
       "locked": {
-        "lastModified": 1759867962,
-        "narHash": "sha256-sIInGdGBbY2PamfWcMm46LPT5ZQuumc85nEaMMGnvGQ=",
+        "lastModified": 1794342685,
+        "narHash": "sha256-eU7SKpA9o+CR5ZXRNoDQ2O3hUgmQSiJz353B7WR8Euc=",
         "owner": "iuricarras",
         "repo": "discord_bot",
-        "rev": "3ecd226fad3fd7344e57e821aab95c9ba085feff",
+        "rev": "b1f81d5b95888a7c54c85c896ac0e1ff115440a8",
         "type": "github"
       },
       "original": {

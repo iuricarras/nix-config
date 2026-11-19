@@ -6,13 +6,12 @@
 }: let
   hostname = config.hostSpec.server.hostname;
 in {
-  environment.etc."nextcloud-admin-pass".text = "DefaultPassword1234";
   services.nextcloud = {
     enable = true;
     package = pkgs.nextcloud35;
     hostName = "apollo.${hostname}";
+    config.adminuser = null;
     https = true;
-    config.adminpassFile = "/etc/nextcloud-admin-pass";
     database.createLocally = true;
     config.dbtype = "mysql";
     configureRedis = true;

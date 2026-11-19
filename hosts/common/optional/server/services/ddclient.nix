@@ -28,6 +28,7 @@ in {
       "aether.${hostname}"
       "minerva.${hostname}"
       "eleuthia.${hostname}"
+      "mnemosyne.${hostname}"
     ];
   };
 }

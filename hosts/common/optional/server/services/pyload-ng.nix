@@ -11,7 +11,7 @@
         ports = ["8000:8000"];
         volumes = [
           "/var/docker/pyload-ng/config:/config"
-          "/mnt/ext/media/downloads:/downloads"
+          "/mnt/ext/downloads:/downloads"
         ];
         environment = {
           TZ = "Europe/Lisbon";
