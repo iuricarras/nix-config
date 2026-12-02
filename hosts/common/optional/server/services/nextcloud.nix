@@ -10,7 +10,6 @@ in {
     enable = true;
     package = pkgs.nextcloud35;
     hostName = "apollo.${hostname}";
-    config.adminuser = null;
     https = true;
     database.createLocally = true;
     config.dbtype = "mysql";

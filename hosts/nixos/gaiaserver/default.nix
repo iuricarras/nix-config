@@ -30,6 +30,7 @@ in {
       #
       "hosts/common/core"
       "hosts/common/disks/ext.nix"
+      "hosts/common/disks/issd.nix"
       #
       # ========== Non-Primary Users to Create ==========
       #
